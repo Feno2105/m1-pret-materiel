@@ -34,8 +34,8 @@ Une ligne par étape, remplie pendant le travail.
 | :---- | :---- | :---- | :---- | :---- |
 | 23:49 | 1 | Dans le squelette liste.html remplissage des 10 trous, ajout des trois équipements, ouverture dans le navigateur et validation en attente(https://validator.w3.org/ 503 Service Unavailable) | | |
 | 00:11 | 2 | Mise en place du squellete et le formulaire completer dans le main et teste | Oublie de quelque type  | extension de vs code |
-|  | 3 |  |  |  |
-|  | 4 |  |  |  |
+| 00:32 | 3 | Lecture des indications puis ouverture de getbootstrap.com triage et recherche dans le doc à partir de la demande du cahier de charge | Footer sans modèle et la recherche des éléments adaptés | confection à partir d'un petit bordure top et d'un texte petit centré et de couleur discrèt |
+| 01:17 | 4 | Ouverture du navigateur, changement de la taille et capture d'écran |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
 
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la largeur de la navigation se replie à partir de 992 px après teste et vérification manuelle commandé par navbar-expand-lg
 
 ---
 
@@ -61,23 +61,23 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Partie / niveau** : 1
+- **Essai seul avant le prompt** (durée, résultat) : 7 minute tout les points sont remplis
+- **Prompt envoyé** : Je voudrais un cheat sheet pour html pour connaître le nom, le rôle et le fonctionnement de chaque balise.
+- **Réponse retenue** (résumé) : meta viewport c est adapte la largeur de la page au mobile et que charest c est l'encodage
 - **Réponse rejetée ou modifiée**, avec la raison :  
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : documentation  
+- **Apprentissage** (une phrase, avec vos mots) : il faut toujours verifier qu'une balise est à la bonne place et qu'elle soit bien fermé.
 
 ### Échange n° 2
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
-- **Prompt envoyé** :  
-- **Réponse retenue** :  
+- **Partie / niveau** : 3 
+- **Essai seul avant le prompt** : 20 minute, résultat navigation, mise en page, tableau, formulaire et bouton principale finis
+- **Prompt envoyé** : Y a t il un moyen de ne pas changer directement un lien <a> en bouton mais plutôt le faire ressemblé à un bouton
+- **Réponse retenue** : oui c'est possible en changant la classe du lien en bouton  
 - **Réponse rejetée ou modifiée** :  
-- **Vérification effectuée** :  
-- **Apprentissage** :
+- **Vérification effectuée** :  Visualisation de la page et intéraction avec.
+- **Apprentissage** : Parfois il faut pensé à toute les possibilités et non pas rester figé sur un détail.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
