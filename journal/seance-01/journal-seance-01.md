@@ -8,7 +8,7 @@
 | **Durée réelle** |  |
 | **Dépôt public** | https://github.com/Feno2105/m1-pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | Remplissage des informations  du journal séance 1 |
 
 ---
 
@@ -36,7 +36,7 @@ Une ligne par étape, remplie pendant le travail.
 | 00:11 | 2 | Mise en place du squellete et le formulaire completer dans le main et teste | Oublie de quelque type  | extension de vs code |
 | 00:32 | 3 | Lecture des indications puis ouverture de getbootstrap.com triage et recherche dans le doc à partir de la demande du cahier de charge | Footer sans modèle et la recherche des éléments adaptés | confection à partir d'un petit bordure top et d'un texte petit centré et de couleur discrèt |
 | 01:17 | 4 | Ouverture du navigateur, changement de la taille et capture d'écran |  |  |
-|  | 5 |  |  |  |
+| 01:54 | 5 | Création du fiche de détail | choix des éléments | Demande à l'IA où dans les docs trouver les éléments approprié |
 |  | 6 |  |  |  |
 
 ### Questions posées par le TP
@@ -79,6 +79,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Vérification effectuée** :  Visualisation de la page et intéraction avec.
 - **Apprentissage** : Parfois il faut pensé à toute les possibilités et non pas rester figé sur un détail.
 
+### Échange n° 3
+
+- **Partie / niveau** : 5
+- **Essai seul avant le prompt** : 10 minute, résultat forme en désordre
+- **Prompt envoyé** : où ce trouve dans le doc de bootstrap les éléments pour arrangé cette fiche selon ce modèle si les contenus sont déja tous là.
+- **Réponse retenue** : dans Components puis Card  
+- **Réponse rejetée ou modifiée** :  
+- **Vérification effectuée** :  
+- **Apprentissage** : 
+
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
@@ -112,44 +122,51 @@ Pour le défi C (Tailwind), complétez la comparaison :
 ## 6\. Auto-évaluation finale (sans IA, de mémoire)
 
 **1\. Quatre balises sémantiques de structure et leur rôle**
+    header : contient les entêtes
+    nav : pour les balises de navigation
+    main : le contenu propre de la page
+    footer : info de pied de page
 
 **2\. Pourquoi associer `label` et champ avec `for` et `id` ?**
+    Le for du label reprend l'id du champ, ce qui relie les deux
 
 **3\. Effet de `col-md-6` à 500 px, puis à 900 px**
 
 **4\. Différence entre `container` et `container-fluid`**
+    container a une largeur maximale qui change selon l'écran et reste centré
+    container-fluid prend toute la largeur, quelle que soit la taille de l'écran.
 
 **5\. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
 **6\. Intérêt et coût d'un framework CSS**
-
+    Gain de temps et des composents déjà prêt à l emploi
 ---
 
 ## 7\. Bilan
 
-- **Une notion maintenant claire** :  
-- **Une notion encore floue** :  
+- **Une notion maintenant claire** : ce que fait réelement meta viewport
+- **Une notion encore floue** :  la gestion de marge sur bootstrap
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  
-- **Part du travail assistée par l'IA** (estimation en %) :  
-- **Question à poser en début de séance 2** :
+- **Part du travail assistée par l'IA** (estimation en %) : 10%
+- **Question à poser en début de séance 2** : 
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | ☒ |
 | Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☒ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
 ## 8\. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur  
-- [ ] Numéro ETU renseigné en tête de journal  
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public  
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`  
-- [ ] Sources placées dans `seance-01/`, commits poussés  
-- [ ] Tag `seance-01` créé et poussé
+- [x] Pages validées sans erreur  
+- [x] Numéro ETU renseigné en tête de journal  
+- [x] Journal placé dans `journal/seance-01/` du dépôt public  
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`  
+- [x] Sources placées dans `seance-01/`, commits poussés  
+- [x] Tag `seance-01` créé et poussé
