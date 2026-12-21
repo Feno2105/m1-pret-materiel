@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
 | 23:49 | 1 | Dans le squelette liste.html remplissage des 10 trous, ajout des trois équipements, ouverture dans le navigateur et validation en attente(https://validator.w3.org/ 503 Service Unavailable) | | |
-|  | 2 |  |  |  |
+| 00:11 | 2 | Mise en place du squellete et le formulaire completer dans le main et teste | Oublie de quelque type  | extension de vs code |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : id c'est l'identifiant unique d'un élément de la page tandis que name c'est le nom que l'on donne à un élément pour l'identifier lors de la manipulation de donnée(envoi). C'est name qui servira à PHP.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
