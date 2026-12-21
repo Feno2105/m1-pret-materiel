@@ -2,11 +2,11 @@
 
 |  |  |
 | :---- | :---- |
-| **Numéro ETU** |  |
-| **Nom et prénom** |  |
-| **Date** |  |
+| **Numéro ETU** | ETU003180 |
+| **Nom et prénom** | RANDRIAMAROLAZA Mamy Fenohasina |
+| **Date** | 21/12/2026 |
 | **Durée réelle** |  |
-| **Dépôt public** |  |
+| **Dépôt public** | https://github.com/Feno2105/m1-pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** |  |
 
@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☒ | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☒ | ☐ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☒ | ☐ | ☐ |
 
 ---
 
