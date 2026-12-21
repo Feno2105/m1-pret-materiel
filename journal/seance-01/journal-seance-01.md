@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
-|  | 1 |  |  |  |
+| 23:49 | 1 | Dans le squelette liste.html remplissage des 10 trous, ajout des trois équipements, ouverture dans le navigateur et validation en attente(https://validator.w3.org/ 503 Service Unavailable) | | |
 |  | 2 |  |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : meta viewport sert notament dans le cas de responsivité et elle indique au navigateur mobile quelle largeur utiliser pour afficher la page. thead sert pour les entêtes et tbody pour le contenu ou bien les données les séparées permet alors de faciliter d'abord la lecture mais aussi faciliter le style de chaque partie avec css.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
