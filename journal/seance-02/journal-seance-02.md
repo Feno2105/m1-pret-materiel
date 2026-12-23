@@ -31,7 +31,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
-|  | 1 |  |  |  |
+| 11:10 | 1 | Remplissage des trous de chaque code dans les fichiers demandés, lançement des commandes et vérification selon les demandes | Manipulation du PDO  | Documentation |
 |  | 2 |  |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
@@ -43,7 +43,9 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 1 : quelle différence de comportement entre `php init.php` lancé une première fois et une seconde fois ? Quel rôle joue `PDO::ERRMODE_EXCEPTION` ? Pourquoi le fichier `.sqlite` n'est-il pas versionné ?**
 
-> Réponse :
+> Réponse : Il n y a aucune différence lorsque l'on lance php init.php puisqu'à chaque fois que l on execute l initiation on supprime et on recrée toute les tables et on réinsert également tout les données d'où l indifférence.
+> PDO::ERRMODE_EXCEPTION permet de mettre en avant les erreurs sql en declenchant une exeption au lieu d'être silencieux
+> le fichier .sqlite n est pas versionné car on l a déclaré dans '.gitignore' 
 
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
@@ -102,13 +104,13 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Partie / niveau** : 1
+- **Essai seul avant le prompt** (durée, résultat) :  15 minutes, la quasi totalité des trous ont été remplis sauf ceux qui concerne le PDO dans db.php
+- **Prompt envoyé** : Comment creer une connection PDO et quelles sont les fonctions que l'on utilise fréquemment et leur rôles
+- **Réponse retenue** (résumé) : $pdo = new PDO('___:' . DB_FILE) -> ouvre la connexion, $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::___) : gestion des erreurs
 - **Réponse rejetée ou modifiée**, avec la raison :  
-- **Vérification effectuée** (documentation PHP, test dans le navigateur, relecture du code) :  
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Vérification effectuée** (documentation PHP, test dans le navigateur, relecture du code) : documentation PHP et relecture du code 
+- **Apprentissage** (une phrase, avec vos mots) : que PDO est un outil intégré à php lui permettant de se connecter à la base avec plusieurs configuration à la main.
 
 ### Échange n° 2
 
