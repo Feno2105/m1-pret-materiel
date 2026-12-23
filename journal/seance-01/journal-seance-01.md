@@ -5,7 +5,7 @@
 | **Numéro ETU** | ETU003180 |
 | **Nom et prénom** | RANDRIAMAROLAZA Mamy Fenohasina |
 | **Date** | 21/12/2026 |
-| **Durée réelle** |  |
+| **Durée réelle** | 1h15 |
 | **Dépôt public** | https://github.com/Feno2105/m1-pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** | Remplissage des informations  du journal séance 1 |
