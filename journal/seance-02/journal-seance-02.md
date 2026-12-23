@@ -32,7 +32,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
 | 11:10 | 1 | Remplissage des trous de chaque code dans les fichiers demandés, lançement des commandes et vérification selon les demandes | Manipulation du PDO  | Documentation |
-|  | 2 |  |  |  |
+| 11:35 | 2 | On a complété les trous puis ajouter une gestion des pastilles pour chaque état |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
@@ -49,7 +49,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
-> Réponse :
+> Réponse : `<?= ... ?>` et `<?php echo ... ?>` ont la même fonctionnement et la même objectif afficher des valeurs, seulement `<?php ... ?>` permet de manipuler également d autre élément telle que le conditionnement ou la boucle. `(int)` devant `$eq['id']` pour assuré que le type de la valeur passer serait un nombre.  
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
@@ -114,13 +114,13 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 2
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
-- **Prompt envoyé** :  
+- **Partie / niveau** : 2
+- **Essai seul avant le prompt** :  15 minutes -> code terminer et relu
+- **Prompt envoyé** : Vérifie la structure si tout les conditions et boucles sont bien fermé et positionné au bonne endroit.
 - **Réponse retenue** :  
 - **Réponse rejetée ou modifiée** :  
 - **Vérification effectuée** :  
-- **Apprentissage** :
+- **Apprentissage** : Bien respecter la hierarchie des conditions.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 

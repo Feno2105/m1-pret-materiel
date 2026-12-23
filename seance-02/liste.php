@@ -1,6 +1,18 @@
+<?php
+require __DIR__ . '/inc/db.php';
+
+$pdo = connecter();
+$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+$couleurs = [
+    'Disponible' => 'text-bg-success',
+    'Prêté'      => 'text-bg-warning',
+    'En panne'   => 'text-bg-danger',
+];
+?>
+
+
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,34 +57,23 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td>VP-001</td>
-                    <td>Vidéoprojecteur</td>
-                    <td><span class="badge rounded-pill text-bg-success">Disponible</span></td>
-                    <td><a href="detail.html" class="btn btn-outline-primary">Voir</a></td>
-                </tr>
-                <tr>
-                    <td>CA-001</td>
-                    <td>Caméra</td>
-                    <td><span class="badge rounded-pill text-bg-warning">Prêté</span></td>
-                    <td><a href="detail.html" class="btn btn-outline-primary">Voir</a></td>
-                </tr>
-                <tr>
-                    <td>EE-001</td>
-                    <td>Ecran externe</td>
-                    <td><span class="badge rounded-pill text-bg-danger">En panne</span></td>
-                    <td><a href="detail.html" class="btn btn-outline-primary">Voir</a></td>
-                </tr>
-                <tr>
-                    <td>MC-001</td>
-                    <td>Microphone</td>
-                    <td><span class="badge rounded-pill text-bg-success">Disponible</span></td>
-                    <td><a href="detail.html" class="btn btn-outline-primary">Voir</a></td>
-                </tr>
+                <?php if (!empty($equipements)): ?>
+                    <?php foreach ($equipements as $eq): ?>
+                        <tr>
+                            <td><?= e($eq['reference']) ?></td>
+                            <td><?= e($eq['designation']) ?></td>
+                            <td><span class="badge rounded-pill <?= $couleurs[$eq['etat']] ?? 'text-bg-secondary' ?>"><?= e($eq['etat']) ?></span></td>
+                            <td><a class="btn btn-sm btn-outline-primary" href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
+                        </tr>
+                    <?php endforeach; ?>
+                <?php else: ?>
+                    <tr>
+                        <td colspan="4" class="text-center">Aucun équipement</td>
+                    </tr>
+                <?php endif; ?>
             </tbody>
         </table>
     </main>
-
     <footer class="container border-top mt-5 py-3 text-center text-body-secondary">
         <p class="mb-0"><small>© 2026 ITUniversity</small></p>
     </footer>
