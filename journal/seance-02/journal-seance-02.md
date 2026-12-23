@@ -33,7 +33,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | :---- | :---- | :---- | :---- | :---- |
 | 11:10 | 1 | Remplissage des trous de chaque code dans les fichiers demandés, lançement des commandes et vérification selon les demandes | Manipulation du PDO  | Documentation |
 | 11:35 | 2 | On a complété les trous puis ajouter une gestion des pastilles pour chaque état |  |  |
-|  | 3 |  |  |  |
+| 11:54 | 3 | Suivi des indications du cahier de charge et modifocation du `formulaire.php` en consequent | Gestion des variables et verification de la date et la transaction | Documentation et aide du support IA |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
@@ -53,7 +53,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
-> Réponse :
+> Réponse : Après actualisation le materiel est bien sous état 'Prété'. Oui le résultat serait le même 
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 
@@ -69,12 +69,12 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Test | Résultat observé | Conforme au cahier des charges ? |
 | :---- | :---- | :---- |
-| Formulaire vide |  |  |
-| E-mail invalide |  |  |
-| Retour antérieur à la sortie |  |  |
-| Prêt valide : prêt enregistré, état de l'équipement modifié |  |  |
-| Actualisation (F5) après enregistrement |  |  |
-| Équipement déjà prêté, valeur du champ modifiée dans les outils de développement |  |  |
+| Formulaire vide | 5 erreur obsevé champ emprunteur, email et les deux dates ainsi que l'equipement ne sont pas conforme aux attentes  | Oui |
+| E-mail invalide | Cela ne passe pas verifier par le serveur  | oui |
+| Retour antérieur à la sortie | Message d'erreur : Le retour prévu ne peut pas être avant la date de sortie. | Oui |
+| Prêt valide : prêt enregistré, état de l'équipement modifié | Prết enregistré et equipement modifier en une seule transaction | Oui |
+| Actualisation (F5) après enregistrement | L'equipement reste bien sous état prété | Oui |
+| Équipement déjà prêté, valeur du champ modifiée dans les outils de développement | Impossible verification du serveur auprès de la base | Oui |
 
 ---
 
@@ -122,6 +122,16 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Vérification effectuée** :  
 - **Apprentissage** : Bien respecter la hierarchie des conditions.
 
+### Échange n° 2
+
+- **Partie / niveau** : 3
+- **Essai seul avant le prompt** :  40 minutes -> code presque termier mais quelque erreur et non optimale
+- **Prompt envoyé** : Comment cree une transaction ainsi qu une requete preparer et comment faire pour verifier si une date est valide. Comment recuperer les valeurs d un POST. 
+Peux tu verifier si ce code est bien organiser.
+- **Réponse retenue** :  une transation est ouvert et doit etre commiter.
+- **Réponse rejetée ou modifiée** :  
+- **Vérification effectuée** :  Documentation et teste sur le navigateur
+- **Apprentissage** : Il faut savoir gerer les état d une variable
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
@@ -148,45 +158,47 @@ Message d'erreur PHP ou SQL copié exactement, avec le fichier et la ligne indiq
 ## 8\. Auto-évaluation finale (sans IA, de mémoire)
 
 **1\. Différence entre GET et POST, avec un usage de chacun dans l'application**
-
+    GET Permet de Lire, rechercher avec ses valeurs visible en url : Utiliser pour la recuperation d'equipement
+    POST pour la creation avec ses valeurs contenu dans le corps de la requete : Utiliser pour l enregistrement d un pret
 **2\. Pourquoi une requête préparée plutôt qu'une concaténation ?**
-
+    Pour éviter les injections sql ou les parametre non desiré.
 **3\. Rôle de `htmlspecialchars`, et faille évitée**
-
+    htmlspecialchars premet de convertir les caractère speciaux du html pour le rendre comprehensible par le navigateur
 **4\. Pourquoi rediriger après un POST réussi ?**
-
+    Pour éviter d'enregistrer le prêt deux fois
 **5\. Différence entre `include` et `require`**
-
+    Les deux insèrent un autre fichier PHP. Si le fichier est introuvable include affiche un avertissement mais la page continue, alors que require provoque une erreur fatale et arrête le script en invoquant l'erreur.
 **6\. Deux défauts de l'organisation actuelle du code (une page, un fichier)**
-
+    Duplication d'élément
+    Affichage et traitement encore dans un meme fichier.
 ---
 
 ## 9\. Bilan
 
-- **Une notion maintenant claire** :  
+- **Une notion maintenant claire** :  Transaction et requete preparer
 - **Une notion encore floue** :  
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  
-- **Part du travail assistée par l'IA** (estimation en %) :  
-- **Trois répétitions ou défauts repérés dans mon code actuel** (pour la séance 3\) : 1\. 2\. 3\.  
+- **Part du travail assistée par l'IA** (estimation en %) :  15% (surtout pour la verification)
+- **Trois répétitions ou défauts repérés dans mon code actuel** (pour la séance 3\) : 1\.barre de navigation 2\.footer 3\.lien bootstrap  
 - **Question à poser en début de séance 3** :
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☐ | ☐ |
-| Connexion et requêtes avec PDO | ☐ | ☐ | ☐ | ☐ |
-| Requêtes préparées | ☐ | ☐ | ☐ | ☐ |
-| Traitement d'un formulaire POST | ☐ | ☐ | ☐ | ☐ |
-| Échappement et failles XSS | ☐ | ☐ | ☐ | ☐ |
+| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☐ | ☒ |
+| Connexion et requêtes avec PDO | ☐ | ☐ | ☒ | ☐ |
+| Requêtes préparées | ☐ | ☐ | ☐ | ☒ |
+| Traitement d'un formulaire POST | ☐ | ☐ | ☐ | ☒ |
+| Échappement et failles XSS | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
 ## 10\. Liste de contrôle avant rendu
 
-- [ ] `php init.php` recrée la base sans erreur  
-- [ ] Numéro ETU renseigné en tête de journal  
-- [ ] Journal placé dans `journal/seance-02/` du dépôt public  
-- [ ] Captures dans `journal/seance-02/captures/`  
-- [ ] Sources placées dans `seance-02/`, fichier `.sqlite` non versionné, commits poussés  
-- [ ] Tag `seance-02` créé et poussé
+- [x] `php init.php` recrée la base sans erreur  
+- [x] Numéro ETU renseigné en tête de journal  
+- [x] Journal placé dans `journal/seance-02/` du dépôt public  
+- [] Captures dans `journal/seance-02/captures/`  
+- [x] Sources placées dans `seance-02/`, fichier `.sqlite` non versionné, commits poussés  
+- [x] Tag `seance-02` créé et poussé

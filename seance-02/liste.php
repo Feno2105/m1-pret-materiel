@@ -30,14 +30,14 @@ $couleurs = [
                     aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <a class="navbar-brand" href="index.html">Prêt de matériel</a>
+                <a class="navbar-brand" href="index.php">Prêt de matériel</a>
                 <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="liste.html">Équipements</a>
+                            <a class="nav-link active" aria-current="page" href="liste.php">Équipements</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="formulaire.html">Nouveau prêt</a>
+                            <a class="nav-link" href="formulaire.php">Nouveau prêt</a>
                         </li>
                     </ul>
                 </div>
