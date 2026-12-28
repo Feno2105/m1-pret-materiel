@@ -41,7 +41,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 |07:45 | 1 | Ajout du code dans index.php puis visite des chemins(pour chaque chemin methode GET, l'URI est le chemin complet comme /equipements/3?q=cam mais le chemin s arrete avant le '?' qui designe une requete) | | |
-| 08:10 | 2 | | | |
+| 08:10 | 2 | Suivis des indications : complète les trous dans chaque code donné puis création des actions et teste des chemins | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -55,8 +55,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 **Partie 2 : que signifie l'opérateur `...` dans `$action(...)` ? Pourquoi distinguer 404 et 405 ? Quel est l'intérêt de convertir les paramètres en entiers à cet endroit ?**
 
-> Réponse :
-
+> Réponse : `...` dans `$action(...)` transforment le tableau en arguments. Distinguer 404 et 405 permet d identifier l erreur réel c est à dire si c est le chemin qui n existe pas ou c est la methode qui ne correspond pas. Afin que les fonctions d action reçoivent directement le type qu il attend car ici elle correspond à un identifiant.
 **Partie 3 : combien de fichiers PHP sont accessibles directement depuis le navigateur ? Que contenait chaque ancienne page que vous avez désormais écrit une seule fois ?**
 
 > Réponse :
@@ -98,13 +97,13 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt (durée, résultat)** :
-- **Prompt envoyé** :
-- **Réponse retenue (résumé)** :
+- **Partie / niveau** : 2
+- **Essai seul avant le prompt (durée, résultat)** : 15 minutes quasi totalité des trous sont remplis
+- **Prompt envoyé** : aide moi à comprendre le fonctionnement de la fonction et verifie si les trous déjà remplis sont correct
+- **Réponse retenue (résumé)** : \d+ permet d avoir des parametres uniquement en int
 - **Réponse rejetée ou modifiée, avec la raison** :
-- **Vérification effectuée (documentation, test, relecture du code)** :
-- **Apprentissage (une phrase, avec vos mots)** :
+- **Vérification effectuée (documentation, test, relecture du code)** : test et relecture du code
+- **Apprentissage (une phrase, avec vos mots)** : bien verifier les imports et ne rien oublier.
 
 ### Échange n° 2
 
