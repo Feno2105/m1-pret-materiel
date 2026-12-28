@@ -42,7 +42,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 |---|---|---|---|---|
 |07:45 | 1 | Ajout du code dans index.php puis visite des chemins(pour chaque chemin methode GET, l'URI est le chemin complet comme /equipements/3?q=cam mais le chemin s arrete avant le '?' qui designe une requete) | | |
 | 08:10 | 2 | Suivis des indications : complète les trous dans chaque code donné puis création des actions et teste des chemins | | |
-| | 3 | | | |
+| 08:50 | 3 | Suivis de exigance du cahier de charge, test et documentation | | |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -58,7 +58,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 > Réponse : `...` dans `$action(...)` transforment le tableau en arguments. Distinguer 404 et 405 permet d identifier l erreur réel c est à dire si c est le chemin qui n existe pas ou c est la methode qui ne correspond pas. Afin que les fonctions d action reçoivent directement le type qu il attend car ici elle correspond à un identifiant.
 **Partie 3 : combien de fichiers PHP sont accessibles directement depuis le navigateur ? Que contenait chaque ancienne page que vous avez désormais écrit une seule fois ?**
 
-> Réponse :
+> Réponse : un seul : index.php . Chaque ancien page contenait : l en-tête html, lien bootstrap, barre de navigation et le footer, la connexion PDO qui est desormais écrit en une seule fois.
 
 **Partie 5 : quelle règle d'architecture déduisez-vous pour les fichiers de configuration, les mots de passe et les bases de données ?**
 
@@ -107,13 +107,44 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 2
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt (durée, résultat)** :
-- **Prompt envoyé** :
-- **Réponse retenue (résumé)** :
-- **Réponse rejetée ou modifiée, avec la raison** :
-- **Vérification effectuée (documentation, test, relecture du code)** :
+- **Partie / niveau** : 3, migration des pages vers la nouvelle architecture
+- **Essai seul avant le prompt (durée, résultat)** : 15 minutes
+- **Prompt envoyé** : ajoute les fonctions absent et corrige, ameliore les fonctions du helpers déjà présent et explique ligne par ligne
+- **Réponse retenue (résumé)** : l'IA a écrit helpers.php avec des explicaiton claire sur le fonctionnement de chaque ligne et des suggestion d amelioration
+- **Réponse rejetée ou modifiée, avec la raison** : le cas default du match dans classe_etat() a été retiré, puisque la base n'accepte que trois états.
+- **Vérification effectuée (documentation, test, relecture du code)** : relecture du code.
+- **Apprentissage (une phrase, avec vos mots)** : 
+
+### Échange n° 3
+
+- **Partie / niveau** : 3, migration des pages vers la nouvelle architecture
+- **Essai seul avant le prompt (durée, résultat)** : 30 minutes, deux page du templates réussit 
+- **Prompt envoyé** : en suivant la directive et le fait de rassemble les page dans un garbit commun modifie les autres page du templates non modifier en suivant l exemple des deux autres.
+- **Réponse retenue (résumé)** : l'IA a écrit detail,liste,acceuil,erreur 
+- **Réponse rejetée ou modifiée, avec la raison** : 
+- **Vérification effectuée (documentation, test, relecture du code)** : relecture du code et test
 - **Apprentissage (une phrase, avec vos mots)** :
+
+### Échange n° 4
+
+- **Partie / niveau** : 3, migration des pages vers la nouvelle architecture
+- **Essai seul avant le prompt (durée, résultat)** : 15 minutes, fonction de traitement déja present de la seance 2 copier et adapter dans action.
+- **Prompt envoyé** : Crée les autres fonction demander par la cahier de charge en respectant les exigences.
+- **Réponse retenue (résumé)** : l'IA a écrit action_accueil, action_retour et à améliorer : action_detail et action_enregistrer
+- **Réponse rejetée ou modifiée, avec la raison** : 
+- **Vérification effectuée (documentation, test, relecture du code)** : relecture du code et test
+- **Apprentissage (une phrase, avec vos mots)** : 
+
+### Échange n° 5
+
+- **Partie / niveau** : 3, vérification
+- **Essai seul avant le prompt (durée, résultat)** : 5minutes
+- **Prompt envoyé** : « est ce que toute les demandes du cahier de charge sont respecter à la lettre »
+- **Réponse retenue (résumé)** : les 14 exigences sont respectées, mais deux de mes modifications avaient cassé des choses. La ligne require_once que j'avais ajoutée dans init.php pointait vers un config.php qui n'existe pas à la racine, donc php init.php plantait. Et public/css/style.css avait été supprimé, donc /css/style.css répondait 404. L'IA a aussi listé ses choix qui ne sont pas dans le sujet : redirection en 303, code 409, deux fonctions en plus dans actions.php, contenu de l'accueil.
+- **Réponse rejetée ou modifiée, avec la raison** : aucune. 
+- **Vérification effectuée (documentation, test, relecture du code)**:  teste et relecture du code
+- **Apprentissage (une phrase, avec vos mots)** : 
+
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
@@ -142,33 +173,33 @@ Message d'erreur copié exactement, avec le fichier et la ligne indiqués.
 
 **1. Définissez le point d'entrée unique et indiquez le problème de la séance 2 qu'il résout**
 
-> 
+> un point d entrée unique c est le fait avoir un seul fichier qui gère toute les requetes et redirection donc un seul fichier visible par le navigateur. Il permet de n exposer qu un seul fichier.
 
 **2. Pourquoi `public/` est-il le seul dossier exposé par le serveur ?**
 
-> 
+> Afin de n exposer que index.php
 
 **3. Que contient `$_SERVER['REQUEST_URI']` et comment isole-t-on le chemin ?**
 
-> 
+> il contient tout ce qui concerne le chemin on l isole dans chemin_courant.
 
 **4. Quelle différence entre une erreur 404 et une erreur 405 ?**
 
-> 
+> 404 si l'adresse n'existe pas et  405 si l'adresse existe, mais  la méthode HTTP utilisée ne correspond pas 
 
 **5. Quel est le rôle de `ob_start()` et `ob_get_clean()` dans la fonction `vue()` ?**
 
-> 
+> ob_start() commence la capture et ob_get_clean() renvoie le contenu capturé sous forme de texte, vide la mémoire et arrête la capture.
 
 **6. Deux défauts de l'organisation actuelle (fonctions globales, SQL dans les actions...)**
 
-> 
+> Toutes les fonctions (connecter, vue, erreur) sont dans le même espace de noms global. Si deux fonctions portent le même nom, ou si un nom existe déjà en PHP, ça plante. Melange entre fontion et SQL
 
 ---
 
 ## 9. Bilan
 
-- **Une notion maintenant claire** :
+- **Une notion maintenant claire** : séparation des fichiers 
 - **Une notion encore floue** :
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
 - **Part du travail assistée par l'IA** (estimation en %) :
@@ -182,20 +213,20 @@ Message d'erreur copié exactement, avec le fichier et la ligne indiqués.
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Lire une requête HTTP (méthode, chemin) | ☐ | ☐ | ☐ | ☐ |
-| Écrire une expression régulière simple | ☐ | ☐ | ☐ | ☐ |
-| Organiser du code en plusieurs fichiers | ☐ | ☐ | ☐ | ☐ |
-| Utiliser les fonctions de mise en tampon (`ob_start`) | ☐ | ☐ | ☐ | ☐ |
-| Notions de sécurité d'un serveur web | ☐ | ☐ | ☐ | ☐ |
+| Lire une requête HTTP (méthode, chemin) | ☐ | ☐ | ☐ | ☒ |
+| Écrire une expression régulière simple | ☐ | ☐ | ☒ | ☐ |
+| Organiser du code en plusieurs fichiers | ☐ | ☐ | ☐ | ☒ |
+| Utiliser les fonctions de mise en tampon (`ob_start`) | ☐ | ☐ | ☒ | ☐ |
+| Notions de sécurité d'un serveur web | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
 ## 10. Liste de contrôle avant rendu
 
-- [ ] `php init.php` recrée la base et `php -S localhost:8000 -t public` démarre l'application
-- [ ] Aucun fichier PHP hors de `public/index.php` n'est accessible directement
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-03/` du dépôt public
-- [ ] Captures dans `journal/seance-03/captures/`
-- [ ] Sources placées dans `seance-03/`, commits poussés
-- [ ] Tag `seance-03` créé et poussé
+- [x] `php init.php` recrée la base et `php -S localhost:8000 -t public` démarre l'application
+- [x] Aucun fichier PHP hors de `public/index.php` n'est accessible directement
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-03/` du dépôt public
+- [x] Captures dans `journal/seance-03/captures/`
+- [x] Sources placées dans `seance-03/`, commits poussés
+- [x] Tag `seance-03` créé et poussé
