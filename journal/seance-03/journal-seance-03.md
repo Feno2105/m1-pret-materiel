@@ -40,8 +40,8 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-|07:40 | 1 | Ajout du code dans index.php puis visite des chemins(pour chaque chemin methode GET, l'URI est le chemin complet comme /equipements/3?q=cam mais le chemin s arrete avant le '?' qui designe une requete) | | |
-| | 2 | | | |
+|07:45 | 1 | Ajout du code dans index.php puis visite des chemins(pour chaque chemin methode GET, l'URI est le chemin complet comme /equipements/3?q=cam mais le chemin s arrete avant le '?' qui designe une requete) | | |
+| 08:10 | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -51,7 +51,7 @@ Notez aussi, en trois lignes, les trois défauts de la séance 2 que vous avez r
 
 **Partie 1 : quelle différence de comportement entre `/equipements` et `/equipements/` avant et après `rtrim` ? Pourquoi `public/` est-il passé en racine du serveur plutôt que `seance-03/` ?**
 
-> Réponse :
+> Réponse : avant rtrim on comparait deux route differente `/equipements` et `/equipements/` qui causait un erreur 404 mais avec elle les deux routes avaient maintenant le meme format qui donnait donc une sorte de normalisation. Le navigateur ne peut demander que les fichiers situés sous la racine donc il pourrait avoir accès à init ou encore d autre fichier par exemple mais avec public comme racine on a accès qu a index.php qui est le seul point d entrée.
 
 **Partie 2 : que signifie l'opérateur `...` dans `$action(...)` ? Pourquoi distinguer 404 et 405 ? Quel est l'intérêt de convertir les paramètres en entiers à cet endroit ?**
 
